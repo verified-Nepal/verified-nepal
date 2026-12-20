@@ -33,4 +33,4 @@ The site attempts to refresh NDRRMA figures every 5 minutes while open. Bundled 
 ## Notes
 
 - This site counts its own page views without cookies, IP addresses or device identifiers (see Privacy).
-- Source: [github.com/onlyutils/verified-nepal](https://github.com/onlyutils/verified-nepal).
+- Source: [github.com/verified-Nepal/verified-nepal](https://github.com/verified-Nepal/verified-nepal).
